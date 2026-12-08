@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.elwoodradley.omaglyph",
+  "name": "omaglyph",
+  "version": "0.1.0",
+  "author": "elwoodradley",
+  "license": "MIT",
+  "description": "The Omarchy menu button with a symbol and colouring of your choice: the logo or one of 160 symbols, in the theme's accent or its window-border gradient. Middle-click to pick.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "omaglyph",
+    "description": "Omarchy menu button with your own symbol and theme colours; middle-click to choose.",
+    "category": "Compositor",
+    "allowMultiple": false,
+    "defaultSection": "left",
+    "defaults": {
+      "glyph": "omarchy",
+      "mode": "gradient",
+      "custom": ""
+    },
+    "schema": [
+      {
+        "key": "mode",
+        "type": "string",
+        "label": "Colouring (plain, accent or gradient)",
+        "description": "Easier from the button: middle-click it.",
+        "defaultValue": "gradient"
+      },
+      {
+        "key": "glyph",
+        "type": "string",
+        "label": "Symbol",
+        "description": "A symbol name from the picker, or \"custom\" to use the symbol below.",
+        "defaultValue": "omarchy"
+      },
+      {
+        "key": "custom",
+        "type": "string",
+        "label": "Your own symbol",
+        "description": "One character, such as a Nerd Font icon.",
+        "defaultValue": ""
+      }
+    ]
+  }
+}
