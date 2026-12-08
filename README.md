@@ -40,7 +40,9 @@ The last line hides the stock menu button, since omaglyph does the same job.
 | Right | Opens a terminal |
 | Middle | Opens the picker |
 
-In the picker, hover a symbol or a colouring to preview it on the bar, and click to keep it. Arrow keys move, Enter chooses, Tab changes the colouring, Escape closes. You can also open it with `omarchy-shell omaglyph toggle`.
+On a trackpad, a middle click is a **three-finger tap**. No middle button or three-finger tap? `omarchy-shell omaglyph toggle` opens the picker too, and you can bind that to a key.
+
+In the picker, hover a symbol or a colouring to preview it on the bar, and click to keep it. Arrow keys move, Enter chooses, Tab changes the colouring, Escape closes.
 
 ## Remove
 

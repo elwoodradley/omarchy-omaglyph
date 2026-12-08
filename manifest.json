@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "author": "elwoodradley",
   "license": "MIT",
-  "description": "The Omarchy menu button with a symbol and colouring of your choice: the logo or one of 160 symbols, in the theme's accent or its window-border gradient. Middle-click to pick.",
+  "description": "The Omarchy menu button with a symbol and colouring of your choice: the logo or one of 160 symbols, in the theme's accent or its window-border gradient. Middle-click (three-finger tap on a trackpad) to pick.",
   "kinds": [
     "bar-widget"
   ],
@@ -14,7 +14,7 @@
   },
   "barWidget": {
     "displayName": "omaglyph",
-    "description": "Omarchy menu button with your own symbol and theme colours; middle-click to choose.",
+    "description": "Omarchy menu button with your own symbol and theme colours; middle-click or three-finger tap to choose.",
     "category": "Compositor",
     "allowMultiple": false,
     "defaultSection": "left",
@@ -28,7 +28,7 @@
         "key": "mode",
         "type": "string",
         "label": "Colouring (plain, accent or gradient)",
-        "description": "Easier from the button: middle-click it.",
+        "description": "Easier from the button: middle-click it (three-finger tap on a trackpad).",
         "defaultValue": "gradient"
       },
       {
